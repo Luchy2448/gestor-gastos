@@ -1,0 +1,129 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║  📚 BIENVENIDO A LA DOCUMENTACIÓN DE ETAPA 1                                ║
+║     Gestor de Gastos Compartidos Familiares - Backend                       ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+¿DÓNDE EMPEZAR?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 1. PRIMERO LEE:
+   └─ README.md
+      (Overview completo y guías por rol)
+
+🏗️  2. LUEGO APRENDE LA ARQUITECTURA:
+   ├─ ETAPA_1/RESUMEN.md
+   │  (¿Qué se hizo en ETAPA 1?)
+   ├─ ETAPA_1/DIAGRAMA_ER.md
+   │  (Visual de todas las tablas y relaciones)
+   └─ ETAPA_1/ARQUITECTURA_DB.md
+      (Diseño profundo de la BD)
+
+🧩 3. COMPRENDE LOS MODELOS:
+   ├─ ETAPA_1/MODELOS_DETALLADO.md
+   │  (Cada modelo explicado en profundidad)
+   ├─ ETAPA_1/RELACIONES.md
+   │  (Cómo se conectan los modelos)
+   └─ ETAPA_1/CODIGO_COMPLEJO.md
+      (Métodos avanzados y scopes)
+
+💾 4. VE CÓMO SE CARGAN LOS DATOS:
+   ├─ ETAPA_1/SEEDERS_Y_FACTORIES.md
+   │  (Datos de prueba y factories)
+   └─ ETAPA_1/FLUJO_ETAPA_1.md
+      (Flujos completos paso a paso)
+
+🚀 5. PLANIFICA ETAPA 2:
+   └─ NEXT_STEPS.md
+      (Qué viene después)
+
+
+LECTURAS RECOMENDADAS POR ROL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👨‍💻 DEVELOPER (Quiero aprender el código)
+   Tiempo: 3-4 horas
+   ├─ README.md
+   ├─ ETAPA_1/MODELOS_DETALLADO.md
+   ├─ ETAPA_1/RELACIONES.md
+   ├─ ETAPA_1/CODIGO_COMPLEJO.md
+   ├─ ETAPA_1/FLUJO_ETAPA_1.md
+   └─ NEXT_STEPS.md
+
+🗄️  DBA (Quiero entender la BD)
+   Tiempo: 2 horas
+   ├─ ETAPA_1/ARQUITECTURA_DB.md
+   ├─ ETAPA_1/DIAGRAMA_ER.md
+   ├─ ETAPA_1/MODELOS_DETALLADO.md (solo relaciones)
+   └─ ETAPA_1/RELACIONES.md
+
+🎯 PROJECT MANAGER (Quiero saber qué se hizo)
+   Tiempo: 30 minutos
+   ├─ README.md
+   ├─ ETAPA_1/RESUMEN.md
+   └─ NEXT_STEPS.md
+
+🧪 QA / TESTER (Quiero entender los datos de prueba)
+   Tiempo: 1 hora
+   ├─ ETAPA_1/SEEDERS_Y_FACTORIES.md
+   ├─ ETAPA_1/FLUJO_ETAPA_1.md
+   └─ ETAPA_1/RESUMEN.md
+
+📚 ESTUDIANTE (Quiero aprender Backend completo)
+   Tiempo: 6+ horas (léelo todo, lentamente)
+   └─ Sigue el orden: COMIENZA_AQUI → README → RESUMEN → ARQUITECTURA → ...
+
+
+ESTRUCTURA DE CARPETAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+documentacion/
+├── README.md                              ← ÍNDICE PRINCIPAL
+├── COMIENZA_AQUI.txt                      ← Este archivo
+└── ETAPA_1/
+    ├── RESUMEN.md                         ← Resumen de ETAPA 1
+    ├── ARQUITECTURA_DB.md                 ← Diseño de BD en profundidad
+    ├── MODELOS_DETALLADO.md               ← Todos los modelos explicados
+    ├── RELACIONES.md                      ← 15 relaciones documentadas
+    ├── CODIGO_COMPLEJO.md                 ← Métodos avanzados
+    ├── SEEDERS_Y_FACTORIES.md             ← Data generation
+    ├── FLUJO_ETAPA_1.md                   ← Flujos de ejecución
+    ├── DIAGRAMA_ER.md                     ← Diagrama entidad-relación
+    └── NEXT_STEPS.md                      ← Plan para ETAPA 2
+
+
+ESTADÍSTICAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total Archivos:        10
+Tamaño Total:          ~237 KB
+Líneas Documento:      ~4,000+
+Ejemplos SQL:          50+
+Ejemplos PHP/Laravel:  80+
+Modelos Documentados:  6
+Relaciones:            15
+Migraciones:           9
+Flujos Explicados:     5
+
+
+TIPS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Cada archivo tiene ejemplos de código REAL del proyecto
+✅ Cada sección explica EL POR QUÉ, no solo el QUÉ
+✅ Incluye SQL real y Laravel/PHP real
+✅ Todo está en ESPAÑOL
+✅ Está optimizado para aprender del backend
+
+⚠️  NO Modifiques estos archivos (son el plan de aprendizaje)
+⚠️  Lee en orden para máximo entendimiento
+⚠️  Si tienes dudas, revisa la sección de FAQ en README.md
+
+
+¿LISTO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👉 Abre: documentacion/README.md
+
+¡Feliz aprendizaje! 🚀
